@@ -1,0 +1,2 @@
+device_code,site_code,category,data_bearing,authorized_route,custody_status,sanitization_status,final_status
+ET-001,S1,laptop,yes,refurbish,verified,verified,refurbished
