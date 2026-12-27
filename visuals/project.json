@@ -1,0 +1,48 @@
+{
+  "project": "School Electronics Retirement Lab",
+  "audience": "School IT and authorized equipment recovery teams",
+  "timezone": "Asia/Karachi",
+  "relevancy": {
+    "label": "Planning relevancy",
+    "start": null,
+    "end": null,
+    "priority_months": [],
+    "basis": "Dates and local priority months await confirmation in the published planning material.",
+    "colors": {
+      "high": "#166534",
+      "moderate": "#854d0e",
+      "low": "#475569"
+    }
+  },
+  "sdg": [
+    12
+  ],
+  "demographics": {
+    "source": "README.md and PILOT_PLAN.md · planning assumptions pending field validation",
+    "accent": "#087f72",
+    "dimensions": [
+      {
+        "label": "Target groups",
+        "categories": [
+          {
+            "label": "Designated school IT owners",
+            "percent": null
+          },
+          {
+            "label": "Qualified equipment recovery provider",
+            "percent": null
+          }
+        ]
+      },
+      {
+        "label": "Planned setting",
+        "categories": [
+          {
+            "label": "Three schools",
+            "percent": null
+          }
+        ]
+      }
+    ]
+  }
+}
